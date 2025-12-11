@@ -1,4 +1,3 @@
-# Launching forms within Winblows
 All regular forms should use the WinbForm class. That class has the most functionality and already includes special window-borders.
 The regular Form class can also be used if custom window borders are required, but those offer less Winblows-specific functionality.
 
