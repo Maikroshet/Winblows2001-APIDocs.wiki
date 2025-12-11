@@ -15,3 +15,12 @@ This Sub also creates a new Winblows process. Because Form does not include `Pro
 ### 3. `RawLaunchForm(frm As Form)`
 This Sub launches the Form specified. It does not create a new instance or create a process.
 This should be used when launching child windows.
+
+## WinbForm-specific properties:
+`Process`: The Process object of the WinbForm.
+
+`Resizeable`: A boolean specifying if the WinbForm is resizeable.
+
+`ProcessName`: The name of the process, if using LaunchFormEx or LaunchForm.
+
+`Arguments`: The arguments passed to the application.
